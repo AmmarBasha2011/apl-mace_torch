@@ -1,20 +1,20 @@
 {
-  "name": "mace_torch",
-  "package": "mace-torch",
-  "version": "1.0.0",
-  "title": "مكتبة mace_torch — مكتبة mace للغة APL للغة APL",
-  "description": "مكتبة mace للغة APL. كلمات عربية للغة APL تلف حزمة mace.",
-  "entry": "mace_torch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mace-torch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mace_torch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mace_torch"
+ "name": "mace_torch",
+ "package": "mace-torch",
+ "version": "1.0.0",
+ "title": "مكتبة mace_torch للغة APL",
+ "description": "مكتبة mace للغة APL. كلمات عربية للغة APL تلف حزمة mace.",
+ "entry": "mace_torch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mace-torch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mace_torch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mace_torch"
 }
